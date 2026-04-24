@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Презентация дипломного проекта: мобильное приложение-планировщик задач и целей на Flutter" />
+  <title>Планировщик задач и целей — дипломный проект</title>
+  <!-- Шрифт Inter (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Шапка: навигация по секциям для удобства комиссии -->
+  <header class="site-header" role="banner">
+    <a href="#hero" class="logo">Планировщик задач и целей</a>
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#about">О проекте</a>
+      <a href="#features">Возможности</a>
+      <a href="#methods">Методы</a>
+      <a href="#demo">Демонстрация</a>
+      <a href="#unique">Особенности</a>
+      <a href="#tech">Технологии</a>
+      <a href="#conclusion">Итоги</a>
+      <a href="#author">Автор</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero: название, слоган, призыв просмотреть функции -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner reveal is-visible">
+        <p class="hero-badge">
+          <span aria-hidden="true">📱</span>
+          Мобильное приложение · Flutter
+        </p>
+        <h1 id="hero-title" class="hero-title">
+          Планировщик задач и целей для повышения личной продуктивности
+        </h1>
+        <p class="hero-slogan">Управляй задачами и целями эффективно</p>
+        <a href="#features" class="btn btn-primary">Посмотреть функции</a>
+        <div class="mobile-nav-cta" aria-hidden="true">
+          <a href="#about">О проекте</a>
+          <a href="#demo">Скриншоты</a>
+          <a href="#tech">Стек</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. О проекте -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <p class="section-label reveal">Раздел 2</p>
+      <h2 id="about-title" class="section-title reveal">О проекте</h2>
+      <div class="about-prose reveal">
+        <p>
+          Разработано кроссплатформенное мобильное приложение для планирования повседневных задач,
+          постановки долгосрочных целей и ведения журнала рефлексии. Интерфейс ориентирован на быстрый
+          ввод данных и наглядное отображение прогресса без лишней нагрузки на пользователя.
+        </p>
+        <p>
+          <strong>Цель разработки</strong> — предоставить удобный инструмент для самоорганизации,
+          объединяющий календарное планирование, работу с целями и методы продуктивности в одном месте.
+        </p>
+        <p>
+          <strong>Проблема:</strong> расфокусировка и хаотичные списки дел снижают эффективность;
+          отсутствие связи между «сегодняшними» задачами и долгосрочными намерениями затрудняет
+          осознанное планирование. Приложение помогает структурировать день, фиксировать цели и
+          анализировать привычки работы с задачами.
+        </p>
+      </div>
+      <div class="about-grid" style="margin-top: 2rem">
+        <article class="about-card reveal reveal-delay-1">
+          <h3>Для кого</h3>
+          <p>Студенты, специалисты и все, кто хочет упорядочить задачи и цели на смартфоне.</p>
+        </article>
+        <article class="about-card reveal reveal-delay-2">
+          <h3>Формат</h3>
+          <p>Локальное приложение: данные на устройстве, работа без постоянного подключения к сети.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Основные возможности (иконки — inline SVG) -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <p class="section-label reveal">Раздел 3</p>
+      <h2 id="features-title" class="section-title reveal">Основные возможности</h2>
+      <p class="section-lead reveal">
+        Ключевые функции, которые демонстрируются при защите проекта.
+      </p>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <h3>Планирование задач по дням</h3>
+          <p>Календарный вид и привязка задач к датам с удобной навигацией по дням.</p>
+        </article>
+        <article class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <h3>Работа с целями</h3>
+          <p>Долгосрочные цели, прогресс и связь отдельных задач с выбранной целью.</p>
+        </article>
+        <article class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Журнал рефлексии</h3>
+          <p>Заметки и осмысление результатов для регулярной самооценки.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h3>Локальные уведомления</h3>
+          <p>Напоминания о задачах на устройстве без внешнего сервера.</p>
+        </article>
+        <article class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Быстрый ввод задач</h3>
+          <p>Ускоренное создание задач с подсказками по формату ввода (время, теги, приоритет).</p>
+        </article>
+        <article class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="12" y2="12"/><line x1="15" y1="15" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Импорт плана из текста</h3>
+          <p>Разбор списка из буфера или файла для массового добавления пунктов плана.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Методы продуктивности -->
+    <section id="methods" class="section methods" aria-labelledby="methods-title">
+      <p class="section-label reveal">Раздел 4</p>
+      <h2 id="methods-title" class="section-title reveal">Методы продуктивности</h2>
+      <p class="section-lead reveal">
+        В приложении можно опираться на распространённые техники тайм-менеджмента.
+      </p>
+      <div class="methods-grid">
+        <article class="method-card reveal">
+          <div class="emoji" aria-hidden="true">🍅</div>
+          <h3>Pomodoro</h3>
+          <p>Рабочие интервалы с короткими перерывами для устойчивой концентрации.</p>
+        </article>
+        <article class="method-card reveal reveal-delay-1">
+          <div class="emoji" aria-hidden="true">📊</div>
+          <h3>Матрица Эйзенхауэра</h3>
+          <p>Разделение задач по важности и срочности для расстановки приоритетов.</p>
+        </article>
+        <article class="method-card reveal reveal-delay-2">
+          <div class="emoji" aria-hidden="true">🐸</div>
+          <h3>Eat That Frog</h3>
+          <p>Сначала самая сложная задача — чтобы снять психологическое сопротивление.</p>
+        </article>
+        <article class="method-card reveal reveal-delay-3">
+          <div class="emoji" aria-hidden="true">⏰</div>
+          <h3>Time Blocking</h3>
+          <p>Планирование дня заранее выделенными блоками времени под задачи.</p>
+        </article>
+        <article class="method-card reveal">
+          <div class="emoji" aria-hidden="true">1️⃣3️⃣5️⃣</div>
+          <h3>Метод 1–3–5</h3>
+          <p>Одна большая, три средние и пять маленьких задач в день — реалистичный фокус.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Демонстрация: галерея в рамке телефона, клик — увеличение -->
+    <section id="demo" class="section demo" aria-labelledby="demo-title">
+      <p class="section-label reveal">Раздел 5</p>
+      <h2 id="demo-title" class="section-title reveal">Демонстрация приложения</h2>
+      <p class="section-lead reveal">
+        Скриншоты из рабочей сборки: под каждым экраном — кратко, что это за функция и как она помогает пользователю.
+        Нажмите на «телефон», чтобы открыть изображение крупнее.
+      </p>
+      <div class="demo-gallery">
+        <figure class="reveal">
+          <div
+            class="phone-frame"
+            role="button"
+            tabindex="0"
+            data-lightbox
+            data-caption="Задачи: календарь и быстрый ввод"
+            aria-label="Увеличить скриншот: задачи"
+          >
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444758_y.jpg" width="390" height="844" alt="Экран задач: новая задача и список по дням" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Главный экран / задачи</figcaption>
+          <p class="phone-explain">
+            Здесь отображается день в ленте дат: можно переключаться между датами и видеть список дел именно на выбранный день.
+            Окно «Новая задача» позволяет быстро записать задачу, указать время, закрепление и при желании связать её с целью — чтобы повседневные шаги не отрывались от долгосрочных планов.
+          </p>
+        </figure>
+        <figure class="reveal reveal-delay-1">
+          <div class="phone-frame" role="button" tabindex="0" data-lightbox data-caption="Таймер и пресеты интервалов" aria-label="Увеличить скриншот: таймер">
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444761_y.jpg" width="390" height="844" alt="Таймер Pomodoro с выбором длительности" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Таймер (фокус-сессии)</figcaption>
+          <p class="phone-explain">
+            Встроенный таймер с крупным отображением времени и готовыми пресетами (1–30 минут) помогает удерживать концентрацию на одной задаче.
+            Это опора для техники Pomodoro и для любых коротких интервалов «сделать сейчас», не выходя в сторонние приложения.
+          </p>
+        </figure>
+        <figure class="reveal reveal-delay-2">
+          <div class="phone-frame" role="button" tabindex="0" data-lightbox data-caption="Выбор метода продуктивности" aria-label="Увеличить скриншот: методы">
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444760_y.jpg" width="390" height="844" alt="Список методов продуктивности" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Методы продуктивности</figcaption>
+          <p class="phone-explain">
+            Пользователь выбирает, какой подход к планированию сейчас актуален: Pomodoro, матрица Эйзенхауэра, «съешь лягушку», тайм-блокинг или метод 1–3–5.
+            От выбора зависит логика подсказок и акцентов в приложении — так одна среда подстраивается под разные стили работы без смены программы.
+          </p>
+        </figure>
+        <figure class="reveal">
+          <div class="phone-frame" role="button" tabindex="0" data-lightbox data-caption="Цели и индикатор прогресса" aria-label="Увеличить скриншот: цели">
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444755_y.jpg" width="390" height="844" alt="Экран целей с прогресс-баром" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Цели и прогресс</figcaption>
+          <p class="phone-explain">
+            Раздел «Цели» предназначен для долгосрочных намерений: видно название, процент выполнения и прогресс-бар.
+            Связанные задачи из ежедневного плана двигают цель вперёд — на экране отображается, сколько шагов уже сделано в рамках выбранной цели.
+          </p>
+        </figure>
+        <figure class="reveal reveal-delay-1">
+          <div class="phone-frame" role="button" tabindex="0" data-lightbox data-caption="Журнал заметок" aria-label="Увеличить скриншот: журнал">
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444762_y.jpg" width="390" height="844" alt="Журнал рефлексии со списком заметок" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Журнал рефлексии</figcaption>
+          <p class="phone-explain">
+            Журнал — место для заметок, планов на период и коротких выводов о том, как прошла неделя или проект.
+            Это поддерживает привычку осмыслять результаты рядом с задачами и целями, а данные хранятся локально на устройстве.
+          </p>
+        </figure>
+        <figure class="reveal reveal-delay-2">
+          <div class="phone-frame" role="button" tabindex="0" data-lightbox data-caption="Оформление: тёмная тема и цветовая схема" aria-label="Увеличить скриншот: настройки">
+            <div class="phone-screen">
+              <img src="assets/screenshots/photo_5431812669758444756_y.jpg" width="390" height="844" alt="Настройки: тема и цветовая схема" loading="lazy" />
+            </div>
+          </div>
+          <figcaption class="phone-caption">Оформление и данные</figcaption>
+          <p class="phone-explain">
+            В настройках можно включить тёмную тему и выбрать цветовую схему интерфейса под предпочтения пользователя.
+            Отдельным блоком доступно управление данными (например, очистка задач, целей или заметок) — удобно при демонстрации и тестировании.
+          </p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Уникальные особенности -->
+    <section id="unique" class="section" aria-labelledby="unique-title">
+      <p class="section-label reveal">Раздел 6</p>
+      <h2 id="unique-title" class="section-title reveal">Уникальные особенности</h2>
+      <p class="section-lead reveal">Акцент при демонстрации перед комиссией.</p>
+      <div class="unique-grid">
+        <div class="unique-item reveal">
+          <span class="unique-num">1</span>
+          <div>
+            <strong>«Умный день»</strong>
+            <span>Автоприоритизация задач с учётом сроков и важности для фокуса на текущем дне.</span>
+          </div>
+        </div>
+        <div class="unique-item reveal reveal-delay-1">
+          <span class="unique-num">2</span>
+          <div>
+            <strong>Анализ откладывания</strong>
+            <span>Наглядная статистика переносов помогает заметить привычку откладывать одни и те же дела.</span>
+          </div>
+        </div>
+        <div class="unique-item reveal reveal-delay-2">
+          <span class="unique-num">3</span>
+          <div>
+            <strong>Без интернета</strong>
+            <span>Локальное хранение данных на устройстве — конфиденциальность и стабильная работа офлайн.</span>
+          </div>
+        </div>
+        <div class="unique-item reveal reveal-delay-3">
+          <span class="unique-num">4</span>
+          <div>
+            <strong>Несколько методов</strong>
+            <span>Один интерфейс для таймера, матрицы приоритетов и других техник — без смены приложения.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Технологии и архитектура -->
+    <section id="tech" class="section tech" aria-labelledby="tech-title">
+      <p class="section-label reveal">Раздел 7</p>
+      <h2 id="tech-title" class="section-title reveal">Технологии и архитектура</h2>
+      <p class="section-lead reveal">
+        Стек выбран с учётом кроссплатформенности, предсказуемого состояния и расширяемости кода.
+      </p>
+      <div class="tech-list reveal">
+        <span class="tech-pill">Flutter</span>
+        <span class="tech-pill">Кроссплатформенность (Android / iOS)</span>
+        <span class="tech-pill">Riverpod</span>
+        <span class="tech-pill">Hive</span>
+        <span class="tech-pill">SharedPreferences</span>
+        <span class="tech-pill">Clean Architecture</span>
+      </div>
+      <p class="tech-desc reveal">
+        <strong>Flutter</strong> — единая кодовая база для мобильных платформ с нативным ощущением интерфейса.
+        <strong>Riverpod</strong> — управление состоянием и зависимостями с явной структурой провайдеров.
+        <strong>Hive</strong> и <strong>SharedPreferences</strong> — локальное хранение структурированных данных и пользовательских настроек.
+        <strong>Clean Architecture</strong> — разделение на слои (домен, данные, представление) для тестируемости и сопровождения.
+      </p>
+    </section>
+
+    <!-- 8. Заключение -->
+    <section id="conclusion" class="section conclusion" aria-labelledby="conclusion-title">
+      <p class="section-label reveal">Раздел 8</p>
+      <h2 id="conclusion-title" class="section-title reveal">Заключение</h2>
+      <div class="conclusion-box reveal">
+        <p style="margin-top: 0; color: var(--color-text-muted)">
+          <strong style="color: var(--color-text)">Итог проекта:</strong>
+          реализовано приложение для планирования задач и целей с журналом, уведомлениями,
+          методами продуктивности и офлайн-хранением данных.
+        </p>
+        <p style="color: var(--color-text-muted)">
+          <strong style="color: var(--color-text)">Практическая значимость:</strong>
+          инструмент может использоваться в учёбе и работе для повседневной самоорганизации без
+          привязки к облачному сервису.
+        </p>
+        <p style="margin-bottom: 0.75rem; color: var(--color-text)"><strong>Возможности развития:</strong></p>
+        <ul>
+          <li>Синхронизация и резервное копирование в облаке (по желанию пользователя).</li>
+          <li>Расширенная аналитика и отчёты по продуктивности.</li>
+          <li>Интеграция с календарями ОС и виджеты на рабочий стол.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9. Блок автора -->
+    <section id="author" class="section author" aria-labelledby="author-title">
+      <p class="section-label reveal">Раздел 9</p>
+      <h2 id="author-title" class="section-title reveal">Автор работы</h2>
+      <div class="author-card reveal">
+        <p class="name"><span class="placeholder-text">Жээнбеков Амин</span></p>
+        <p class="meta"><span class="placeholder-text">ПЛИТ №99</span></p>
+        <p class="meta">Год защиты: <strong>2026</strong></p>
+        <p class="meta" style="margin-top: 1rem; font-size: 0.85rem">
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Дипломный проект
+  </footer>
+
+  <!-- Lightbox: увеличение по клику -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Просмотр скриншота">
+    <div class="lightbox-inner">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Закрыть">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
